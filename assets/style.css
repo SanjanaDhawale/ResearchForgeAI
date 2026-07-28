@@ -1,0 +1,92 @@
+/* ===============================
+   ResearchForge AI
+   Professional UI Theme
+================================ */
+
+/* Hide Streamlit branding */
+#MainMenu,
+footer,
+header {
+    visibility: hidden;
+}
+
+/* Main page */
+.main .block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2rem;
+    max-width: 1350px;
+}
+
+/* Hero */
+.hero-card {
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    padding: 28px;
+    border-radius: 18px;
+    color: white;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.15);
+}
+
+.hero-card h1{
+    margin:0;
+    font-size:36px;
+}
+
+.hero-card p{
+    opacity:.9;
+    margin-top:8px;
+}
+
+/* Glass cards */
+
+.card{
+    background:white;
+    border-radius:18px;
+    padding:22px;
+    border:1px solid #e5e7eb;
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+}
+
+/* Sidebar */
+
+section[data-testid="stSidebar"]{
+    background:#f8fafc;
+}
+
+/* Buttons */
+
+.stButton>button{
+    width:100%;
+    border-radius:12px;
+    height:48px;
+    border:none;
+    font-weight:600;
+    font-size:16px;
+    background:#2563eb;
+    color:white;
+}
+
+.stButton>button:hover{
+    background:#1d4ed8;
+}
+
+/* Inputs */
+
+.stTextInput input,
+.stTextArea textarea{
+    border-radius:12px !important;
+}
+
+/* Upload */
+
+[data-testid="stFileUploader"]{
+    border-radius:12px;
+}
+
+/* Footer */
+
+.footer{
+    text-align:center;
+    color:#777;
+    margin-top:30px;
+}
