@@ -1,120 +1,143 @@
-# 📚 ResearchForge AI
+# ResearchForge AI
 
-An AI-powered research paper generation platform built using **Streamlit** and **Google Gemini AI**. ResearchForge AI assists students, researchers, and professionals in generating structured research papers from user-provided topics, objectives, keywords, and supporting documents.
+An AI-powered research paper assistant that helps students, researchers, and educators create structured IEEE-style research paper drafts efficiently.
 
----
+## Overview
 
-## 🚀 Features
+ResearchForge AI simplifies the research writing workflow by guiding users from topic selection to a well-structured IEEE-style draft. It combines AI-assisted planning, outline generation, content generation, quality review, and document export into a single workflow.
 
-- 🤖 AI-powered research paper generation using Google Gemini
-- 📝 Topic, objective, and keyword input
-- 📂 Document upload support
-- 📄 Structured research paper generation
-- 📥 Export research paper as DOCX
-- 📄 Export research paper as PDF
-- 🎨 Professional Streamlit user interface
-- ⚡ Fast and simple workflow
+The project is designed for educational and research purposes, helping users organize ideas, improve productivity, and create professional research paper drafts.
 
 ---
 
-## 🛠️ Tech Stack
+## Target Users
+
+- Students
+- Researchers
+- Faculty members
+- Academic project teams
+
+---
+
+## Features
+
+- AI-assisted research topic planning
+- Automatic outline generation
+- Section-wise content generation
+- IEEE-style draft formatting
+- Content review and refinement
+- DOCX export
+- Simple Streamlit web interface
+
+---
+
+## Technology Stack
 
 - Python
 - Streamlit
-- Google Gemini API
+- Gemini API
 - python-docx
-- ReportLab
-- Markdown
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
-```
+```text
 ResearchForge-AI/
 │
 ├── app.py
-├── assets/
-├── components/
-├── services/
-│   ├── export/
-│   ├── workflow/
-│   └── ...
-├── utils/
 ├── requirements.txt
 ├── README.md
-└── .gitignore
+├── modules/
+├── utils/
+├── templates/
+├── exports/
+└── assets/
 ```
 
 ---
 
-## ⚙️ Installation
+## Setup
 
-Clone the repository
+1. Clone the repository.
+2. Create and activate a Python virtual environment.
+3. Install the dependencies from `requirements.txt`.
+4. Configure the Gemini API key.
+5. Run the Streamlit application.
+6. Open the local URL displayed by Streamlit in your browser.
 
-```bash
-git clone <repository-url>
+---
+
+## Usage
+
+1. Launch the application.
+2. Enter a research topic.
+3. Generate an outline.
+4. Generate section-wise content.
+5. Review and edit the generated draft.
+6. Export the final IEEE-style draft as a DOCX document.
+
+---
+
+## Architecture
+
+```text
+User
+   │
+   ▼
+Streamlit User Interface
+   │
+   ▼
+Workflow Orchestrator
+   │
+   ▼
+AI Service (Gemini API)
+   │
+   ▼
+Research Draft Generator
+   │
+   ▼
+Quality Review
+   │
+   ▼
+IEEE-style DOCX Export
 ```
 
-Move into the project directory
+---
 
-```bash
-cd ResearchForge-AI
-```
+## Evaluation (v2)
 
-Install dependencies
+The second version focused on improving workflow consistency and usability.
 
-```bash
-pip install -r requirements.txt
-```
+Results:
 
-Run the application
-
-```bash
-streamlit run app.py
-```
+- Improved structured output generation.
+- Better organization of paper sections.
+- Cleaner document export.
+- Simpler user workflow through a single orchestrated AI pipeline.
 
 ---
 
-## 📸 Application Workflow
+## Limitations
 
-1. Enter research topic
-2. Enter research objective
-3. Add keywords
-4. Upload supporting document (optional)
-5. Generate research paper using Gemini AI
-6. Review generated content
-7. Download as DOCX or PDF
+- AI-generated content should always be reviewed by the user.
+- Generated references require manual verification.
+- Internet access is required for AI generation.
+- The application creates IEEE-style drafts but does not guarantee publication acceptance.
+- Output quality depends on the clarity of the user's research prompt.
 
 ---
 
-## 📦 Dependencies
+## Future Improvements
 
-- Streamlit
-- Google Generative AI
-- python-docx
-- ReportLab
-
----
-
-## 🎯 Future Scope
-
-- Citation generation
-- Multiple export formats
-- Literature review assistance
-- Research paper templates
-- Collaboration support
+- PDF export
+- Citation manager integration
+- Multiple AI model support
+- Collaborative editing
+- Research history dashboard
 
 ---
 
-## 👩‍💻 Developed By
+## License
 
-**Sanjana Dhawale**
-
-Bachelor of Engineering (AI & ML)
-
----
-
-## 📄 License
-
-This project is developed for educational purposes.
+This project was developed as part of the FlyRank AI Fluency Program for educational purposes.
